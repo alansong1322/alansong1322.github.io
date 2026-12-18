@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Alan (Zixi) Song</title>
+    <meta name="author" content="Alan (Zixi) Song">
+    <meta name="description" content="Alan (Zixi) Song is a fourth-year undergraduate at Carnegie Mellon University studying neuroscience (computational), robotics, and machine learning. His research focuses on 3D vision and visual representation learning.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Alan (Zixi) Song">
+    <meta property="og:description" content="Computer vision and neuroscience (computational) at Carnegie Mellon University.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/alan-icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="preload" href="assets/fonts/lato-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/ma-shan-zheng-name.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="site.js" defer></script>
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <h1 class="name">Alan (Zixi) Song <span lang="zh-Hans">宋子熙</span></h1>
+        <a class="bio-photo" href="assets/alan-song.webp" data-preview aria-label="View full portrait of Alan Song">
+          <img src="assets/alan-song.webp" width="1536" height="1025" alt="Alan Song in patterned sunlight by a window" fetchpriority="high">
+        </a>
+        <div class="bio-text">
+          <p>
+            I’m a fourth-year undergraduate at <a href="https://www.cmu.edu/">Carnegie Mellon University</a> studying neuroscience (computational), robotics, and machine learning.
+            I work on 3D vision with <a href="https://shubhtuls.github.io/">Shubham Tulsiani</a> at the <a href="https://www.ri.cmu.edu/">Robotics Institute</a>.
+          </p>
+          <p>
+            During my time at CMU, I’ve been fortunate to have <a href="https://www.cmu.edu/dietrich/psychology/directory/core-training-faculty/tarr-michael.html">Michael Tarr</a> and <a href="https://www.cs.cmu.edu/~deva/">Deva Ramanan</a> as mentors and to collaborate with <a href="https://andrewluo.net/">Andrew Luo</a> and <a href="https://jacob-prince.github.io/">Jacob Prince</a>.
+          </p>
+          <p>
+            Please <a href="mailto:zixis@andrew.cmu.edu">shoot me an email</a> if you’d like to chat or collaborate!
+          </p>
+          <p class="bio-links">
+            <a href="mailto:zixis@andrew.cmu.edu" title="zixis@andrew.cmu.edu">Email</a> &nbsp;/&nbsp;
+            <a href="https://github.com/alansong1322">GitHub</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/alan-z-song/">LinkedIn</a>
+          </p>
+        </div>
+      </header>
+
+      <section class="section-header" aria-labelledby="news">
+        <h2 id="news">News</h2>
+        <ul class="dated-list news">
+          <li>
+            <time datetime="2026-12-17">Dec 17, 2026</time>
+            <div>Our paper <a href="https://arxiv.org/abs/2605.12491">Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores</a> was accepted at the <em>International Conference on Learning Representations (<strong>ICLR</strong>), 2027</em>.</div>
+          </li>
+          <li>
+            <time datetime="2026-12-17">Dec 17, 2026</time>
+            <div>We open-sourced <a href="https://open-vgl.github.io/">OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning</a>.</div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section-header">
+        <h2 id="research">Research</h2>
+        <p>I’m interested in 3D and 4D representation learning and how these learned representations can support robots acting in complex, unstructured real-world scenarios.</p>
+        <p class="equal">* Co-first authors, equal contribution</p>
+      </section>
+
+      <section class="papers" aria-labelledby="research">
+        <article class="paper" id="openvgl">
+          <div class="paper-media">
+            <a href="assets/openvgl-teaser.mp4" data-preview="video" aria-label="Play the full OpenVGL video">
+              <video width="640" height="360" muted playsinline preload="none" poster="assets/openvgl-poster.jpg" src="assets/openvgl-preview.mp4" aria-hidden="true"></video>
+              <svg class="play-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <circle cx="16" cy="16" r="15" fill="#101828" fill-opacity=".8"/>
+                <path d="M12 9.5 23 16 12 22.5Z" fill="white"/>
+              </svg>
+            </a>
+          </div>
+          <div class="paper-info">
+            <h3 class="papertitle"><a href="https://open-vgl.github.io/">OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning</a></h3>
+            <div class="paper-authors">
+              <a href="https://www.zhongxiaocong.com/">Zhongxiao Cong*</a>,
+              <strong>Alan Z. Song*</strong>,
+              <a href="https://andrewowens.com/">Andrew Owens</a>,
+              <a href="https://shubhtuls.github.io/">Shubham Tulsiani</a>
+            </div>
+            <div class="paper-venue"><em>arXiv</em>, 2026</div>
+            <div class="paper-links">
+              <a href="https://open-vgl.github.io/">project page</a> /
+              <a href="https://arxiv.org/abs/2612.27228">arXiv</a> /
+              <a href="https://github.com/alansong1322/OpenVGL">code</a> /
+              <details>
+                <summary>bibtex</summary>
+                <div class="citation">
+                  <pre><code>@article{cong2026openvgl,
+  title = {{OpenVGL}: Multi-view Pre-training Enables Efficient Visual Geometry Learning},
+  author = {Cong, Zhongxiao and Song, Alan Z. and Owens, Andrew and Tulsiani, Shubham},
+  journal = {arXiv preprint arXiv:2612.27228},
+  year = {2026}
+}</code></pre>
+                </div>
+              </details>
+            </div>
+            <p class="paper-desc">A fully open recipe for visual geometry learning: pre-train on 4M unlabeled video clips, adapt with only 50K public 3D-labeled sequences, and match or outperform models trained on millions of 3D-labeled sequences.</p>
+          </div>
+        </article>
+
+        <article class="paper" id="veca">
+          <div class="paper-media">
+            <a href="assets/veca-teaser.png" data-preview aria-label="Enlarge the VECA figure">
+              <img src="assets/veca-teaser.png" width="2272" height="1018" alt="VECA’s core-periphery attention compared with all-to-all attention, with feature maps, computation costs and segmentation accuracy." loading="lazy">
+            </a>
+          </div>
+          <div class="paper-info">
+            <h3 class="papertitle"><a href="https://arxiv.org/abs/2605.12491">Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores</a></h3>
+            <div class="paper-authors">
+              <strong>Alan Z. Song*</strong>,
+              <span class="author">Yinjie Chen*</span>,
+              <a href="https://ezacngm.github.io/">Mu Nan</a>,
+              <a href="https://www.cs.cmu.edu/~deva/">Deva Ramanan</a>,
+              <a href="https://www.cmu.edu/dietrich/psychology/directory/core-training-faculty/tarr-michael.html">Michael J. Tarr</a>,
+              <a href="https://andrewluo.net/">Andrew F. Luo</a>
+            </div>
+            <div class="paper-venue"><em>International Conference on Learning Representations (<strong>ICLR</strong>), 2027</em></div>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2605.12491v2">arXiv</a> /
+              <a href="https://github.com/alansong1322/VECA">code</a> /
+              <details>
+                <summary>bibtex</summary>
+                <div class="citation">
+                  <pre><code>@inproceedings{song2027vision,
+  title = {Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores},
+  author = {Alan Z. Song and Yinjie Chen and Mu Nan and Deva Ramanan and Michael J. Tarr and Andrew F. Luo},
+  booktitle = {International Conference on Learning Representations},
+  year = {2027},
+  eprint = {2605.12491},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2605.12491v2}
+}</code></pre>
+                </div>
+              </details>
+            </div>
+            <p class="paper-desc">VECA shows that strong visual representations can emerge without direct patch-to-patch attention, using learned elastic cores to enable scalable, linear-time Vision Transformers for high-resolution vision.</p>
+          </div>
+        </article>
+
+        <article class="paper highlighted" id="psn">
+          <div class="paper-media">
+            <a href="assets/psn.png" data-preview aria-label="Enlarge the PSN figure">
+              <img src="assets/psn.png" width="1191" height="591" alt="PSN compares signal, noise and data distributions, then denoises observations in the signal and data subspaces.">
+            </a>
+          </div>
+          <div class="paper-info">
+            <h3 class="papertitle"><a href="https://github.com/jacob-prince/PSN">Partitioning Signal and Noise (PSN): A modality-general denoising technique for neural responses</a></h3>
+            <div class="paper-authors">
+              <a href="https://jacob-prince.github.io/">Jacob S. Prince</a>,
+              <a href="https://orbilu.uni.lu/profile?uid=50065259">Heiko H. Schütt</a>,
+              <strong>Alan Song</strong>,
+              <span class="author">Peter Brotherwood</span>,
+              <a href="https://bcs.mit.edu/directory/greta-tuckute">Greta Tuckute</a>,
+              <a href="https://mila.quebec/en/directory/ian-charest">Ian Charest</a>,
+              <a href="https://www.mayo.edu/research/faculty/hermes-miller-dora-ph-d/bio-20471548">Dora Hermes</a>,
+              <span class="author">David G. C. Hildebrand</span>,
+              <a href="https://www.cmu.edu/dietrich/psychology/directory/core-training-faculty/tarr-michael.html">Michael J. Tarr</a>,
+              <a href="https://visionlab.harvard.edu/george/">George A. Alvarez</a>,
+              <a href="https://konklab.fas.harvard.edu/">Talia Konkle</a>,
+              <a href="https://cse.umn.edu/bme/kendrick-kay">Kendrick Kay</a>
+            </div>
+            <div class="paper-venue"><em>Manuscript in preparation</em>, 2026</div>
+            <div class="paper-links">
+              <a href="https://github.com/jacob-prince/PSN">code</a> /
+              <details>
+                <summary>bibtex</summary>
+                <div class="citation">
+                  <pre><code>@unpublished{prince2026psn,
+  title = {Partitioning Signal and Noise ({PSN}): A modality-general denoising technique for neural responses},
+  author = {Prince, J. S. and Schütt, H. H. and Song, A. and Brotherwood, P. and Tuckute, G. and Charest, I. and Hermes, D. and Hildebrand, D. G. C. and Tarr, M. J. and Alvarez, G. A. and Konkle, T. and Kay, K.},
+  year = {2026},
+  note = {Manuscript in preparation}
+}</code></pre>
+                </div>
+              </details>
+            </div>
+            <p class="paper-desc">A modality-general framework for denoising neural responses.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section-header" aria-labelledby="teaching">
+        <h2 id="teaching">Teaching</h2>
+        <ul class="dated-list">
+          <li>
+            <span>Spring 2027</span>
+            <div>Advanced Systems Neuroscience (03‑363 / 03‑763) Grader.</div>
+          </li>
+          <li>
+            <span>Fall 2026</span>
+            <div><a href="https://www.mlcourse.org/10423/overview">Generative AI</a> (10‑423 / 10‑623 / 10‑723) Teaching Assistant.</div>
+          </li>
+          <li>
+            <span>Spring 2026</span>
+            <div><a href="https://www.cs.cmu.edu/~10701-s26/index.html">Introduction to Machine Learning</a> (10‑701), for PhD students. Teaching Assistant.</div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section-header" aria-labelledby="honors">
+        <h2 id="honors">Honors and Awards</h2>
+        <ul class="dated-list">
+          <li>
+            <span>2026–2027</span>
+            <div>Honorable Mention, <a href="https://cra.org/about/awards/outstanding-undergraduate-researcher-award/">CRA Outstanding Undergraduate Researcher Awards</a></div>
+          </li>
+          <li>
+            <span>2026–2027</span>
+            <div><a href="https://www.cs.cmu.edu/research/undergraduate-research/honors-thesis">SCS Honors Undergraduate Research Thesis</a>, Carnegie Mellon University</div>
+          </li>
+          <li>
+            <span>2026</span>
+            <div>One of four CMU nominees for the <a href="https://www.cmu.edu/fso/prestigious-%20scholarships/national/goldwater/">Barry M. Goldwater Scholarship</a> ($7,500)</div>
+          </li>
+          <li>
+            <span>2025–2026</span>
+            <div>Year-long <a href="https://www.cmu.edu/ni/academics/undergrad/research-fellowships-computational-neuroscience">NIH Undergraduate Fellowship in Neural Computation</a> ($18,340)</div>
+          </li>
+          <li>
+            <span>2025</span>
+            <div><a href="https://www.cmu.edu/uro/summer%20research%20fellowships/SURF/">CMU Summer Undergraduate Research Fellowship</a> ($5,600), featured on <a href="https://www.cmu.edu/news/stories/archives/2025/december/cmu-junior-creates-new-tool-to-inspect-epilepsy-data">CMU News</a>.</div>
+          </li>
+          <li>
+            <span>2024, 2025, 2026</span>
+            <div>Dean’s High Honor List, Carnegie Mellon University</div>
+          </li>
+        </ul>
+      </section>
+
+      <footer class="site-footer">
+        <p>Updated December 2026. Website template by <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.</p>
+      </footer>
+    </main>
+
+    <dialog aria-label="Media preview">
+      <form method="dialog"><button aria-label="Close preview">×</button></form>
+      <div class="preview-content"></div>
+    </dialog>
+  </body>
+</html>
