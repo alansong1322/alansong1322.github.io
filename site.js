@@ -10,31 +10,28 @@ function playClip() {
   }
 }
 
-function stopClip() {
-  clip.pause();
-  if (clip.readyState) clip.currentTime = 0;
-}
-
-videoLink.addEventListener("mouseenter", playClip);
-videoLink.addEventListener("mouseleave", stopClip);
-videoLink.addEventListener("focus", () => {
-  if (videoLink.matches(":focus-visible")) playClip();
+clip.loop = true;
+reducedMotion.addEventListener("change", () => {
+  if (reducedMotion.matches) clip.pause();
+  else playClip();
 });
-videoLink.addEventListener("blur", stopClip);
 clip.addEventListener("playing", () => videoLink.classList.add("playing"));
 clip.addEventListener("pause", () => videoLink.classList.remove("playing"));
+
+playClip();
 
 for (const link of document.querySelectorAll("[data-preview]")) {
   link.addEventListener("click", (event) => {
     if (!preview.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     if (link === videoLink && !clip.canPlayType("video/mp4")) return;
     event.preventDefault();
-    stopClip();
+    clip.pause();
     if (link === videoLink) {
       const video = document.createElement("video");
       video.controls = true;
       video.playsInline = true;
       video.autoplay = true;
+      video.loop = true;
       video.muted = true;
       video.poster = clip.poster;
       video.src = link.href;
@@ -53,6 +50,7 @@ for (const link of document.querySelectorAll("[data-preview]")) {
 preview.addEventListener("close", () => {
   content.querySelector("video")?.pause();
   content.replaceChildren();
+  playClip();
 });
 preview.addEventListener("click", (event) => {
   if (event.target === preview) preview.close();
